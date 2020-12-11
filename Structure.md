@@ -1,0 +1,1 @@
+This page pertains to the structure of the ROV which consists of the frame and the dry tube.
