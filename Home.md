@@ -1,6 +1,6 @@
 ## Table of Content
-1. [Material]()
+1. [Material](https://github.com/notthesinger/ROV_Project/wiki/Material)
 2. 
 
-## Over View
+## OverView
 This project contains the code and plans to build an ROV. The ROV will be controlled using an `Arduino DUE`.
