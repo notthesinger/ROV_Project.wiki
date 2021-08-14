@@ -41,7 +41,11 @@ K (cathode) --> GND
 ## Rotary Encoder - Controlling Power
 
 CLK --> pin 48 
+
 DT  --> pin 46 
+
 SW  --> pin 45 
+
 PWR --> +5 volts
+
 GND --> GND
