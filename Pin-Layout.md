@@ -31,3 +31,9 @@ K (cathode) --> GND
 
 ![10K Potentiometer](https://components101.com/sites/default/files/component_pin/potentiometer-pinout.png)
 *Figure 1: 10K Potentiometer*
+
+1 --> +5 volts
+
+2 --> Vo (LCD Display)
+
+3 --> GND
