@@ -37,3 +37,5 @@ K (cathode) --> GND
 2 --> Vo (LCD Display)
 
 3 --> GND
+
+## Rotary Encoder - Controlling Power
