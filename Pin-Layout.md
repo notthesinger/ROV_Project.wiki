@@ -49,3 +49,5 @@ SW  --> pin 45
 PWR --> +5 volts
 
 GND --> GND
+
+##  I2C Multiplexer
